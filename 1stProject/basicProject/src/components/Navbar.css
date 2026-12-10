@@ -1,0 +1,29 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% - 48px);
+    max-width: 1280px;
+    margin: 0 auto;
+    height: 72px;
+}
+
+.nike img {
+    width: 100px;
+    height: auto;
+}
+
+button {
+    all: unset;
+    padding: 6px 16px;
+    background-color: red;
+    color: white;
+    height: 32px;
+    font-weight: 500;
+}
+
+nav ul{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
